@@ -1,0 +1,6 @@
+import ProductDetailClient from "@/components/ProductDetailClient";
+
+export default async function ProductDetailPage({ params }) {
+  const { id } = await params;
+  return <ProductDetailClient id={id} />;
+}
