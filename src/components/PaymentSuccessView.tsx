@@ -91,7 +91,8 @@ export default function PaymentSuccessView() {
               Verifying Your Payment...
             </h1>
             <p className="mt-2 text-sm text-stone-600 dark:text-stone-400">
-              Confirming your Stripe Checkout session securely on our Express server.
+              Confirming your Stripe Checkout session securely on our Express
+              server.
             </p>
           </>
         ) : verified ? (
@@ -113,13 +114,17 @@ export default function PaymentSuccessView() {
             {payment && (
               <div className="mt-6 space-y-2 rounded-2xl border border-stone-200 bg-stone-50 p-4 text-left text-xs dark:border-stone-800 dark:bg-stone-900/60">
                 <div className="flex justify-between gap-2">
-                  <span className="text-stone-500 dark:text-stone-400">Amount Paid</span>
+                  <span className="text-stone-500 dark:text-stone-400">
+                    Amount Paid
+                  </span>
                   <span className="font-bold text-stone-900 dark:text-stone-100">
                     {formatCurrency(payment.amount, payment.currency)}
                   </span>
                 </div>
                 <div className="flex justify-between gap-2">
-                  <span className="text-stone-500 dark:text-stone-400">Verified On</span>
+                  <span className="text-stone-500 dark:text-stone-400">
+                    Verified On
+                  </span>
                   <span className="font-semibold text-stone-800 dark:text-stone-200">
                     {formatDate(payment.verifiedAt)}
                   </span>
@@ -158,9 +163,12 @@ export default function PaymentSuccessView() {
             <h1 className="mt-5 font-serif text-2xl font-extrabold text-stone-900 dark:text-stone-100">
               Payment Verification Failed
             </h1>
-            <p className="mt-2 text-sm text-red-700 dark:text-red-300">{error}</p>
+            <p className="mt-2 text-sm text-red-700 dark:text-red-300">
+              {error}
+            </p>
             <p className="mt-2 text-xs text-stone-500 dark:text-stone-400">
-              Make sure you are signed in with the Vendor account that started checkout.
+              Make sure you are signed in with the Vendor account that started
+              checkout.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">
               {sessionId && (
